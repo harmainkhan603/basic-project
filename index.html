@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Single Page App</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="navigate('home')">Home</button>
+        <button onclick="navigate('settings')">Settings</button>
+    </nav>
+
+    <!-- Main container for dynamic content -->
+    <main id="app-root">
+        <h1>Welcome</h1>
+        <p>This is the home screen of your desktop app.</p>
+    </main>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
